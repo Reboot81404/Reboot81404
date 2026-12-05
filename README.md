@@ -37,6 +37,6 @@ I enjoy working across different areas of software development, with a particula
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Reboot81404&layout=compact&theme=transparent&hide_border=true)
+<!-- ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Reboot81404&layout=compact&theme=transparent&hide_border=true) -->
 
 ---
